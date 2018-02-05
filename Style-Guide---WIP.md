@@ -99,7 +99,7 @@ multi-line comment
 
 ### Formatting
 
-* Use hex color codes unless using rgba().
+* Use hex color codes unless using rgba(). (or are we happy with color names as well?)
 * When possible, use shorthand hex values.
 * Use lower case letters when declaring hex codes.
 * Do not specify units for 0 values.
