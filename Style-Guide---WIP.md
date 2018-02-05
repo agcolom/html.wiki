@@ -9,7 +9,8 @@ There are many ways to write HTML, CSS and JavaScript. Whilst showing all possib
 * Indentation with tabs/xx spaces. (need to specify)
 * Use indentation for all html elements (or do we use indentation for all elements except the direct children of ```<html>```, ```<body>```, ```<script>```, or ```<style>```?).
 
-``` <!-- 
+```
+<!-- 
 This demonstrates the preferred indentations and styling
 I will update once we've agreed where we use indentation
 -->
