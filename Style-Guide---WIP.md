@@ -26,7 +26,7 @@ I will update once we've agreed where we use indentation
 </head>
 <body>
 <h1>Sample styled page</h1>
-  <p>This page is just a demo.</p>
+<p>This page is just a demo.</p>
 </body>
 </html>
 ```
