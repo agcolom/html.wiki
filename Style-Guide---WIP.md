@@ -9,6 +9,22 @@ There are many ways to write HTML, CSS and JavaScript. Whilst showing all possib
 * Indentation with tabs/xx spaces. (need to specify)
 * Use indentation for all html elements (or do we use indentation for all elements except the direct children of ```<html>```, ```<body>```, ```<script>```, or ```<style>```?).
 
+``` <!-- This demonstrates the preferred indentations and styling -->
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Sample styled page</title>
+    <style>
+      body { background: navy; color: yellow; }
+    </style>
+  </head>
+  <body>
+    <h1>Sample styled page</h1>
+    <p>This page is just a demo.</p>
+  </body>
+</html>
+```
+
 ### Formatting
 
 * Use lowercase (or uppercase?) for the doctype declaration (need to specify)
