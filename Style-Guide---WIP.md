@@ -6,7 +6,7 @@ There are many ways to write HTML, CSS and JavaScript. Whilst showing all possib
 
 ### Spacing
 
-* Indentation with tabs/xx spaces. (need to specify)
+* Indentation with **tabs/xx spaces**. **(need to specify)**
 * Use indentation for all html elements.
 
 ```
@@ -66,7 +66,7 @@ in favor of
 
 ### Comments
 
-HTML comments are always preceded by a blank line. There must be a single space between the comment token and the comment text. (Q: do we want to specify comment formatting i.e. comments should start with a capital letter but do not require to end with a full stop unless you are writing full sentences?)
+HTML comments are always preceded by a blank line. There must be a single space between the comment token and the comment text. Comments should start with a capital letter but do not require to end with a full stop unless you are writing full sentences.
 
 ```
 <!-- Example of a single line HTML comment -->
@@ -96,7 +96,7 @@ multi-line comment
 
 ### Formatting
 
-* Use hex color codes unless using rgba(). (or are we happy with color names as well?)
+* Use hex color codes unless using rgba(). **(or are we happy with color names as well?)**
 * When possible, use shorthand hex values.
 * Use lower case letters when declaring hex codes.
 * Do not specify units for 0 values.
@@ -105,7 +105,7 @@ multi-line comment
 
 ### Comments
 
-CSS comments are always preceded by a blank line. There must be a single space between the comment token and the comment text. (Q: do we want to specify comment formatting i.e. comments should start with a capital letter but do not require to end with a full stop unless you are writing full sentences?)
+CSS comments are always preceded by a blank line. There must be a single space between the comment token and the comment text. Comments should start with a capital letter but do not require to end with a full stop unless you are writing full sentences.
 
 ```
 /* Example of a single line CSS comment */
