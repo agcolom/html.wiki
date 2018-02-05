@@ -105,7 +105,7 @@ When comments take up multiple lines, have the opening ```/*``` and closing ```*
 
 * Use double quotes instead of single quotes where possible.
 * Use semicolons at the end of your statements.
-* Use of semicolons.
+
 
 ### Comments
 
