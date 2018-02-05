@@ -6,12 +6,21 @@ There are many ways to write HTML, CSS and JavaScript. Whilst showing all possib
 
 ### Spacing
 
-* Indentation with tabs.
-* Don't indent the direct children of html, body, script, or style. Indent everything else.
-* No whitespace at the end of line or on blank lines.
-* Separate attributes with a space.
+* Indentation with tabs/xx spaces. (need to specify)
+* Use indentation for all html elements except the direct children of ```<html>```, ```<body>```, ```<script>```, or ```<style>```. 
 
 ### Formatting
+
+* Use lowercase names for elements and attributes.
+* Quote attribute values with double quotes.
+* Include the optional closing tags.
+* Self-closing elements should/should not be closed. (need to specify)
+
+### Comments
+
+HTML comments are always preceded by a blank line. There must be a single space between the comment token and the comment text. (Q: do we want to specify comment formatting i.e. comments should start with a capital letter but do not require to end with a full stop unless you are writing full sentences?)
+
+When comments take up more than one lines, break line after ```<!--```, write your comment, and then close the comment in a next line with ```-->```.
 
 ## CSS
 
