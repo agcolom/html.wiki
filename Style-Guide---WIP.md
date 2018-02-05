@@ -13,6 +13,7 @@ There are many ways to write HTML, CSS and JavaScript. Whilst showing all possib
 
 * Use lowercase (or uppercase?) for the doctype declaration (need to specify)
 * Use lowercase names for elements and attributes.
+* Self-closing tags should be closed.
 * Quote attribute values with double quotes.
 * Include the optional closing tags.
 * Self-closing elements should/should not be closed. (need to specify)
