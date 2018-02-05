@@ -15,6 +15,12 @@ There are many ways to write HTML, CSS and JavaScript. Whilst showing all possib
 * Use lowercase names for elements and attributes.
 * Self-closing tags should be closed.
 * No escaped characters - except invisible characters.
+
+```
+&#x05D0; <!-- Should be avoided -->
+א <!-- This is preferred --> 
+```
+
 * Quote attribute values with double quotes.
 * Include the optional closing tags.
 * Self-closing elements should/should not be closed. (need to specify)
