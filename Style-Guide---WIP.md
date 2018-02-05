@@ -41,7 +41,7 @@ in favor of
 HTML comments are always preceded by a blank line. There must be a single space between the comment token and the comment text. (Q: do we want to specify comment formatting i.e. comments should start with a capital letter but do not require to end with a full stop unless you are writing full sentences?)
 
 ```
-<!-- Example of single line HTML comment -->
+<!-- Example of a single line HTML comment -->
 ```
 
 When comments take up multiple lines, have the opening ```<!--``` and closing ```-->``` on their own on a new line. 
@@ -82,7 +82,7 @@ multi-line comment
 CSS comments are always preceded by a blank line. There must be a single space between the comment token and the comment text. (Q: do we want to specify comment formatting i.e. comments should start with a capital letter but do not require to end with a full stop unless you are writing full sentences?)
 
 ```
-/* Example of single line CSS comment */
+/* Example of a single line CSS comment */
 ```
 
 When comments take up multiple lines, have the opening ```/*``` and closing ```*/``` on their own on a new line, and start each line of the comment with a ```*``` followed by a single space 
