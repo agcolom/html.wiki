@@ -58,7 +58,7 @@ multi-line comment
 ### Spacing
 
 * Use a space after a property name's colon, do not use a space before the colon.
-* Use a space before the opening brace in rule declaration.
+* Add a space before the opening brace in rule declaration.
 * Place the closing brace of a rule declaration on a new line.
 * Add a blank line between rule declarations to make the CSS readable.
 * When listing multiple selectors associated with the same CSS rule, add a new line after each comma.
@@ -72,8 +72,6 @@ multi-line comment
 * When possible, use shorthand hex values.
 * Use lower case letters when declaring hex codes.
 * Do not specify units for 0 values.
-* Avoid cascading selectors that are more than 3 selectors long.
-* Avoid unnecessary cascading selectors.
 * Use double quotes instead of single quotes.
 * Always have a semicolon at the end of each declaration.
 
@@ -99,6 +97,28 @@ When comments take up multiple lines, have the opening ```/*``` and closing ```*
 
 ### Spacing
 
+* Use a space after a property name's colon, do not use a space before the colon.
+* Use braces for ```if```,```else```,```for```,```while```,```try```. These should go on multiple lines with the closing brace on its on line.
+
 ### Formatting
 
+* Use double quotes instead of single quotes.
+* Use semicolons at the end of your statements.
+* Make use of semicolons
+
 ### Comments
+
+JavaScript comments are always preceded by a blank line. There must be a single space between the comment token and the comment text. 
+
+```
+/* Example of a single line JavaScript comment */
+```
+
+When comments take up multiple lines, have the opening ```/*``` and closing ```*/``` on their own on a new line, and start each line of the comment with a ```*``` followed by a single space 
+
+```
+/*
+* Example of a JavaScript 
+* multi-line comment
+*/
+```
