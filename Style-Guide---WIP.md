@@ -20,8 +20,15 @@ There are many ways to write HTML, CSS and JavaScript. Whilst showing all possib
 
 HTML comments are always preceded by a blank line. There must be a single space between the comment token and the comment text. (Q: do we want to specify comment formatting i.e. comments should start with a capital letter but do not require to end with a full stop unless you are writing full sentences?)
 
-When comments take up more than one lines, break line after ```<!--```, write your comment, and then close the comment in a next line with ```-->```.
+When comments take up multiple lines, have the opening ```<!--``` and closing ```-->``` on their own on a new line. 
 
+```<!-- 
+This is an example 
+of a multi-line comment
+-->```
+  
 ## CSS
+
+
 
 ## JavaScript 
