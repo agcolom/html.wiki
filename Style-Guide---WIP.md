@@ -15,20 +15,90 @@ There are many ways to write HTML, CSS and JavaScript. Whilst showing all possib
 * Quote attribute values with double quotes.
 * Include the optional closing tags.
 * Self-closing elements should/should not be closed. (need to specify)
+* Angle brackets should be closed on the same line as their preceding element or attribute
+
+```
+<-- This should be avoided -->
+<table
+><tr><th>Month</th><th>Temperature</th></tr
+></table>
+```
+
+in favor of 
+
+```
+<-- This is more readable -->
+<table>
+  <tr>
+    <th>Month</th>
+    <th>Temperature</th>
+  </tr>
+</table>
+```
 
 ### Comments
 
 HTML comments are always preceded by a blank line. There must be a single space between the comment token and the comment text. (Q: do we want to specify comment formatting i.e. comments should start with a capital letter but do not require to end with a full stop unless you are writing full sentences?)
 
+```
+<!-- Example of single line HTML comment -->
+```
+
 When comments take up multiple lines, have the opening ```<!--``` and closing ```-->``` on their own on a new line. 
 
-```<!-- 
-This is an example 
-of a multi-line comment
--->```
-  
+```
+<!--
+Example of an HTML 
+multi-line comment
+-->
+```
+
 ## CSS
 
+### Spacing
+
+* Use a space after a property name's colon, do not use a space before the colon.
+* Use a space before the opening brace in rule declaration.
+* Place the closing brace of a rule declaration on a new line.
+* Add a blank line between rule declarations to make the CSS readable.
+* When listing multiple selectors associated with the same CSS rule, add a new line after each comma.
+* Indent selectors within media queries.
+* Use indentation for CSS properties.
+* Do not use spaces within parenthesis for urls.
+
+### Formatting
+
+* Use hex color codes unless using rgba().
+* When possible, use shorthand hex values.
+* Use lower case letters when declaring hex codes.
+* Do not specify units for 0 values.
+* Avoid cascading selectors that are more than 3 selectors long.
+* Avoid unnecessary cascading selectors.
+* Use double quotes instead of single quotes.
+* Always have a semicolon at the end of each declaration.
+
+### Comments
+
+CSS comments are always preceded by a blank line. There must be a single space between the comment token and the comment text. (Q: do we want to specify comment formatting i.e. comments should start with a capital letter but do not require to end with a full stop unless you are writing full sentences?)
+
+```
+/* Example of single line CSS comment */
+```
+
+When comments take up multiple lines, have the opening ```/*``` and closing ```*/``` on their own on a new line, and start each line of the comment with a ```*``` followed by a single space 
+
+```
+/*
+* Example of a CSS 
+* multi-line comment
+*/
+```
 
 
 ## JavaScript 
+
+### Spacing
+
+### Formatting
+
+### Comments
