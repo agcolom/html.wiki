@@ -7,36 +7,33 @@ There are many ways to write HTML, CSS and JavaScript. Whilst showing all possib
 ### Spacing
 
 * Indentation with tabs/xx spaces. (need to specify)
-* Use indentation for all html elements (or do we use indentation for all elements except the direct children of ```<html>```, ```<body>```, ```<script>```, or ```<style>```?).
+* Use indentation for all html elements.
 
 ```
-<!-- 
-This demonstrates the preferred indentations and styling
-I will update once we've agreed where we use indentation
--->
-<!DOCTYPE html>
+<!-- This demonstrates the preferred indentations and styling -->
+<!doctype html>
 <html>
-<head>
-  <title>Sample styled page</title>
-  <style>
-  body { 
-    background: navy; 
-    color: yellow; 
-  }
-  </style>
-</head>
-<body>
-<h1>Sample styled page</h1>
-<p>This page is just a demo.</p>
-</body>
+  <head>
+    <title>Sample styled page</title>
+    <style>
+      body { 
+        background: navy; 
+        color: yellow; 
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Sample styled page</h1>
+    <p>This page is just a demo.</p>
+  </body>
 </html>
 ```
 
 ### Formatting
 
-* Use lowercase (or uppercase?) for the doctype declaration (need to specify)
-* Use lowercase names for elements and attributes.
-* Self-closing tags should be closed. (check that everyone agrees)
+* Use lowercase for the doctype declaration 
+* Use lowercase names for elements and attributes, unless the example aims at demonstrating that upppercase tags are allowed. In this case, an example that utilizes uppercase for one tag, should use uppercase for all tags.
+* Self-closing tags should be closed, unless the example aims at demonstrating that self-closing tags do not need to be closed.
 * No escaped characters - except invisible characters.
 
 ```
@@ -45,7 +42,7 @@ I will update once we've agreed where we use indentation
 ```
 
 * Quote attribute values with double quotes.
-* Include the optional closing tags.
+* Include the optional closing tags, unless the example aims at .
 * Angle brackets should be closed on the same line as their preceding element or attribute.
 
 ```
@@ -142,7 +139,7 @@ When comments take up multiple lines, have the opening ```/*``` and closing ```*
 JavaScript comments are always preceded by a blank line. There must be a single space between the comment token and the comment text. 
 
 ```
-/* Example of a single line JavaScript comment */
+// Example of a single line JavaScript comment
 ```
 
 When comments take up multiple lines, have the opening ```/*``` and closing ```*/``` on their own on a new line, and start each line of the comment with a ```*``` followed by a single space. 
