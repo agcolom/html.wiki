@@ -7,10 +7,11 @@ There are many ways to write HTML, CSS and JavaScript. Whilst showing all possib
 ### Spacing
 
 * Indentation with tabs/xx spaces. (need to specify)
-* Use indentation for all html elements except the direct children of ```<html>```, ```<body>```, ```<script>```, or ```<style>```. 
+* Use indentation for all html elements (or do we use indentation for all elements except the direct children of ```<html>```, ```<body>```, ```<script>```, or ```<style>```?).
 
 ### Formatting
 
+* Use lowercase (or uppercase?) for the doctype declaration (need to specify)
 * Use lowercase names for elements and attributes.
 * Quote attribute values with double quotes.
 * Include the optional closing tags.
@@ -102,9 +103,9 @@ When comments take up multiple lines, have the opening ```/*``` and closing ```*
 
 ### Formatting
 
-* Use double quotes instead of single quotes.
+* Use double quotes instead of single quotes where possible.
 * Use semicolons at the end of your statements.
-* Make use of semicolons
+* Use of semicolons.
 
 ### Comments
 
@@ -114,7 +115,7 @@ JavaScript comments are always preceded by a blank line. There must be a single 
 /* Example of a single line JavaScript comment */
 ```
 
-When comments take up multiple lines, have the opening ```/*``` and closing ```*/``` on their own on a new line, and start each line of the comment with a ```*``` followed by a single space 
+When comments take up multiple lines, have the opening ```/*``` and closing ```*/``` on their own on a new line, and start each line of the comment with a ```*``` followed by a single space. 
 
 ```
 /*
