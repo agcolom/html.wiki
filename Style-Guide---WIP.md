@@ -35,7 +35,7 @@ I will update once we've agreed where we use indentation
 
 * Use lowercase (or uppercase?) for the doctype declaration (need to specify)
 * Use lowercase names for elements and attributes.
-* Self-closing tags should be closed.
+* Self-closing tags should be closed. (check that everyone agrees)
 * No escaped characters - except invisible characters.
 
 ```
@@ -45,7 +45,6 @@ I will update once we've agreed where we use indentation
 
 * Quote attribute values with double quotes.
 * Include the optional closing tags.
-* Self-closing elements should/should not be closed. (need to specify)
 * Angle brackets should be closed on the same line as their preceding element or attribute.
 
 ```
