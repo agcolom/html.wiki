@@ -40,7 +40,7 @@ I will update once we've agreed where we use indentation
 * No escaped characters - except invisible characters.
 
 ```
-&#x05D0; <!-- Should be avoided -->
+&#x05D0; <!-- This should be avoided -->
 א <!-- This is preferred --> 
 ```
 
