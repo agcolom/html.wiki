@@ -14,10 +14,11 @@ There are many ways to write HTML, CSS and JavaScript. Whilst showing all possib
 * Use lowercase (or uppercase?) for the doctype declaration (need to specify)
 * Use lowercase names for elements and attributes.
 * Self-closing tags should be closed.
+* No escaped characters - except invisible characters.
 * Quote attribute values with double quotes.
 * Include the optional closing tags.
 * Self-closing elements should/should not be closed. (need to specify)
-* Angle brackets should be closed on the same line as their preceding element or attribute
+* Angle brackets should be closed on the same line as their preceding element or attribute.
 
 ```
 <-- This should be avoided -->
